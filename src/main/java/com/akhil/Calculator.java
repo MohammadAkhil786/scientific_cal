@@ -45,19 +45,20 @@ public class Calculator extends JFrame implements ActionListener {
         setVisible(true);
     }
 
-    public int add(int a, int b) {
+    // Calculation methods
+    public static int add(int a, int b) {
         return a + b;
     }
 
-    public int subtract(int a, int b) {
+    public static int subtract(int a, int b) {
         return a - b;
     }
 
-    public int multiply(int a, int b) {
+    public static int multiply(int a, int b) {
         return a * b;
     }
 
-    public double divide(double a, double b) {
+    public static double divide(double a, double b) {
         if (b == 0) {
             throw new IllegalArgumentException("Cannot divide by zero");
         }
@@ -105,7 +106,7 @@ public class Calculator extends JFrame implements ActionListener {
                         newNumber = true;
                         return;
                     }
-                    result = num1 / num2;
+                    result = divide(num1, num2);
                     break;
                 default:
                     return;
